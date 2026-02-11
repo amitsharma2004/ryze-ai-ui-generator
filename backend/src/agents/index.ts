@@ -24,5 +24,18 @@ export {
   type GeneratorOutput,
 } from './generator.js'
 
+// Explainer Agent
+export {
+  generateExplanation,
+  mockGenerateExplanation,
+  streamExplanation,
+  mockStreamExplanation,
+  type ExplainerInput,
+  type ExplainerOutput,
+  type Decision,
+  type Change,
+  type ExplanationChunk,
+} from './explainer.js'
+
 // Shared Types
 export type { AgentConfig, AgentResponse } from './types.js'

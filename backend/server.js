@@ -29,8 +29,10 @@ app.get('/api/health', (req, res) => {
 // Note: Agent routes will be added after TypeScript compilation
 // import plannerRoutes from './src/routes/planner.js'
 // import generatorRoutes from './src/routes/generator.js'
+// import explainerRoutes from './src/routes/explainer.js'
 // app.use('/api/planner', plannerRoutes)
 // app.use('/api/generator', generatorRoutes)
+// app.use('/api/explainer', explainerRoutes)
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`)

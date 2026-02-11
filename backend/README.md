@@ -79,6 +79,21 @@ Body: {
 }
 ```
 
+### Explainer Agent
+```
+POST /api/explainer/explain
+Body: {
+  "plan": { ... },
+  "generatedCode": "...",
+  "userIntent": "...",
+  "useMock": true
+}
+```
+
+```
+GET /api/explainer/stream?plan=...&generatedCode=...&userIntent=...
+```
+
 ### Users
 ```
 GET /api/users
