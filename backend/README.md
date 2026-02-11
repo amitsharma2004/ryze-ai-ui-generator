@@ -63,6 +63,22 @@ Body: {
 }
 ```
 
+### Generator Agent
+```
+POST /api/generator/generate
+Body: {
+  "plan": { ... },
+  "fullFile": true
+}
+```
+
+```
+POST /api/generator/validate-code
+Body: {
+  "code": "..."
+}
+```
+
 ### Users
 ```
 GET /api/users
