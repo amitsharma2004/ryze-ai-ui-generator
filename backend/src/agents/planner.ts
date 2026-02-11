@@ -1,4 +1,4 @@
-import { COMPONENT_WHITELIST } from '../../../shared/components'
+import { COMPONENT_WHITELIST } from '../../../shared/components.js'
 
 /**
  * Planner Agent - Converts user intent to UI component plans
@@ -283,8 +283,8 @@ Generate a UI plan following the rules and format specified.
         throw new Error(`LLM API error: ${response.statusText}`)
       }
 
-      const data = await response.json()
-      return data.choices[0].message.content
+      const data = await response.json() as any
+      return data.choices[0].message.content as string
     } catch (error) {
       if (attempt === maxRetries - 1) {
         throw error

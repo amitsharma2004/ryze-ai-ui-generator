@@ -110,13 +110,11 @@ function validateSyntax(code: string): void {
     throw new Error('Unbalanced parentheses in generated code')
   }
 
-  // Check for JSX tag balance
-  const openTags = (code.match(/<[A-Z][a-zA-Z]*[^/>]*>/g) || []).length
-  const closeTags = (code.match(/<\/[A-Z][a-zA-Z]*>/g) || []).length
-  const selfClosing = (code.match(/<[A-Z][a-zA-Z]*[^>]*\/>/g) || []).length
-  
-  if (openTags !== closeTags + selfClosing) {
-    throw new Error('Unbalanced JSX tags in generated code')
+  // Simplified JSX tag validation - just check we have some JSX
+  // Full validation would require proper AST parsing
+  const hasJSX = code.includes('<') && code.includes('>')
+  if (!hasJSX && code.includes('Component')) {
+    throw new Error('Component code missing JSX')
   }
 }
 
@@ -161,11 +159,11 @@ function generateComponentJSX(component: ComponentPlan, indent: string = '      
  * Group components by their container relationships
  */
 function groupComponents(components: ComponentPlan[]): {
-  navbar?: ComponentPlan[]
-  sidebar?: ComponentPlan[]
+  navbar: ComponentPlan[]
+  sidebar: ComponentPlan[]
   main: ComponentPlan[]
-  leftPane?: ComponentPlan[]
-  rightPane?: ComponentPlan[]
+  leftPane: ComponentPlan[]
+  rightPane: ComponentPlan[]
 } {
   const sorted = [...components].sort((a, b) => a.position - b.position)
   

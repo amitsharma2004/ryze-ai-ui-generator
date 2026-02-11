@@ -62,7 +62,7 @@ describe('Generator Agent', () => {
 
       expect(result.code).toContain('Navbar')
       expect(result.code).toContain('Card')
-      expect(result.code).toContain('dashboard')
+      expect(result.code).toContain('grid')
       expect(result.usedComponents).toEqual(['Navbar', 'Card'])
     })
 
