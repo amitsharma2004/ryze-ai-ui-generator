@@ -1,0 +1,90 @@
+/* LOCKED STYLES - DO NOT MODIFY */
+
+.sidebar {
+  height: 100vh;
+  background-color: #111827;
+  color: #ffffff;
+  transition: width 0.3s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.expanded {
+  width: 16rem;
+}
+
+.collapsed {
+  width: 4rem;
+}
+
+.header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #374151;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.toggleButton {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggleButton:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+.nav {
+  flex: 1;
+  padding: 1rem 0;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  color: #9ca3af;
+  text-decoration: none;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.navItem:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+.navItem.active {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.navIcon {
+  font-size: 1.25rem;
+  min-width: 1.25rem;
+}
+
+.navLabel {
+  white-space: nowrap;
+}

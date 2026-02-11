@@ -1,0 +1,59 @@
+/* LOCKED STYLES - DO NOT MODIFY */
+
+.chartContainer {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.title {
+  margin: 0 0 1rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.axis {
+  stroke: #e5e7eb;
+  stroke-width: 2;
+}
+
+.bar {
+  fill: #3b82f6;
+  transition: fill 0.2s;
+}
+
+.bar:hover {
+  fill: #2563eb;
+}
+
+.line {
+  fill: none;
+  stroke: #3b82f6;
+  stroke-width: 2;
+}
+
+.dot {
+  fill: #3b82f6;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.label {
+  fill: #6b7280;
+  font-size: 0.75rem;
+  text-anchor: middle;
+}
+
+.value {
+  fill: #111827;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-anchor: middle;
+}
